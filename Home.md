@@ -3,7 +3,7 @@ Welcome to the HitBox-Module wiki!
 This module is made for an good and fast alternative to other hitbox systems. This module is utilizing GetPartsBoundsInBox Api. Here is a showcase and example of how to use it.
 _________________________________________________________________________________________________________________________________________________________
 
-First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13686981783/HitboxModule3). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox
+First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13687114812/HitboxModule4). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox
 
 ```lua
 local HitBoxHandler = require(game.ReplicatedStorage.HitboxModule)
