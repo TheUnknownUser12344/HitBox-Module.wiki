@@ -1,4 +1,4 @@
-HitBox:GetTouchingParts() : {}
+'''luaHitBox:GetTouchingParts() : {}```
 
 Returns a table of every part thats touching.
 _________________________________________________________________________________________________________________________________________________________
