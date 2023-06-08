@@ -3,7 +3,7 @@ Welcome to the HitBox-Module wiki!
 This module is made for an good and fast alternative to other hitbox systems. This module is utilizing GetPartsBoundsInBox Api. Here is a showcase and example of how to use it.
 _________________________________________________________________________________________________________________________________________________________
 
-First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13686367060/HitboxModule). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox
+First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13686649141/HitboxModule2). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox
 
 ```lua
 local HitBoxHandler = require(game.ReplicatedStorage.HitboxModule)
@@ -38,3 +38,11 @@ humanoid:TakeDamage(25)
 end
 ```
 ![Second Showcase](https://github.com/TheUnknownUser12344/HitBox-Module/assets/128866149/33783f3a-d456-4597-af0f-2a64f3882dcc)
+_________________________________________________________________________________________________________________________________________________________
+
+Now for something more advance we can make it check for humanoids with a delay forever.
+_________________________________________________________________________________________________________________________________________________________
+
+```lua
+
+```
