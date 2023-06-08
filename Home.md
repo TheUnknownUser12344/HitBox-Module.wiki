@@ -44,5 +44,31 @@ Now for something more advance we can make it check for humanoids with a delay f
 _________________________________________________________________________________________________________________________________________________________
 
 ```lua
+local PreviousTick = tick()
 
+local SavedHumanoids = {}
+
+while task.wait() do
+    local AllHumanoid = newHitBox:GetAllHumanoids()
+
+    if #AllHumanoid > 0 then
+	for index, humanoids in AllHumanoid do
+	    newHitBox:AddToFilter(humanoids)
+	    table.insert(SavedHumanoids, humanoids)
+	    humanoids:TakeDamage(20)
+	end
+    end
+
+    if tick() - PreviousTick >= 2 then
+	for index, humanoids in SavedHumanoids do
+	    newHitBox:RemoveFromFilter(humanoids)
+	end
+
+	for index, humanoids in SavedHumanoids do
+	    table.remove(SavedHumanoids, index)
+	end
+        PreviousTick = tick()
+    end
+end
 ```
+![Third Showcase](https://github.com/TheUnknownUser12344/HitBox-Module/assets/128866149/72232023-2518-4bb3-a08c-39428b291535)
