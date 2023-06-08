@@ -36,3 +36,5 @@ for _, humanoid in AllHumanoid do
 humanoid:TakeDamage(25)
 
 end
+```
+![Second Showcase](https://github.com/TheUnknownUser12344/HitBox-Module/assets/128866149/33783f3a-d456-4597-af0f-2a64f3882dcc)
