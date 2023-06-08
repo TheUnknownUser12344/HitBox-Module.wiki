@@ -27,3 +27,12 @@ Now this method will return the first humanoid the part comes in contact with.
 
 Here is the difference between the two in roblox.
 _________________________________________________________________________________________________________________________________________________________
+![First Showcase](https://github.com/TheUnknownUser12344/HitBox-Module/assets/128866149/76f19581-d13c-4f91-9fdc-9b0b051c01bc)
+_________________________________________________________________________________________________________________________________________________________
+Now we can do damage to the humanoids since we now have the humanoids:
+```lua
+for _, humanoid in AllHumanoid do
+
+humanoid:TakeDamage(25)
+
+end
