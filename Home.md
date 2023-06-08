@@ -1,4 +1,29 @@
 Welcome to the HitBox-Module wiki!
 
 This module is made for an good and fast alternative to other hitbox systems. This module is utilizing GetPartsBoundsInBox Api. Here is a showcase and example of how to use it.
-___________________________________________________________________________________________________________________________________________________________
+_________________________________________________________________________________________________________________________________________________________
+
+First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13686367060/HitboxModule). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox
+
+```lua
+local HitBoxHandler = require(game.ReplicatedStorage.HitboxModule)
+
+--TestPart will be the part that will act as a weapon
+
+local newHitBox = HitBoxHandler.new(workspace:WaitForChild("TestPart"))
+```
+______________________________________________________________________________________________________________________________________________________
+
+Now that its setup to actually get all the humanoids or parts that the TestPart is interacting with what we can do is :
+
+```lua
+local AllHumanoid = newHitBox:GetAllHumanoids()
+```
+This will return all the humanoids the part is in contact with. Alternatively, you can do :
+```lua
+local Humanoid = newHitBox:GetFirstHumanoid()
+```
+Now this method will return the first humanoid the part comes in contact with.
+
+Here is the difference between the two in roblox.
+_________________________________________________________________________________________________________________________________________________________
