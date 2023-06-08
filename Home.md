@@ -3,7 +3,7 @@ Welcome to the HitBox-Module wiki!
 This module is made for an good and fast alternative to other hitbox systems. This module is utilizing GetPartsBoundsInBox Api. Here is a showcase and example of how to use it.
 _________________________________________________________________________________________________________________________________________________________
 
-First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13687114812/HitboxModule4). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox
+First you would want to get the module [HItBox-Module](https://www.roblox.com/library/13687114812/HitboxModule4). In the tutorial it will just be a damage part. In a server script you can start by requiring the module and creating a new hitbox.
 
 ```lua
 local HitBoxHandler = require(game.ReplicatedStorage.HitboxModule)
@@ -74,4 +74,4 @@ while task.wait() do
 end
 ```
 ![Third Showcase](https://github.com/TheUnknownUser12344/HitBox-Module/assets/128866149/72232023-2518-4bb3-a08c-39428b291535)
-Optionally, you can experiment with the AddDelay method
+Optionally, you can experiment with the AddDelay method.
