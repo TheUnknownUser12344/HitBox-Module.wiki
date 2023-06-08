@@ -1,4 +1,6 @@
-'''luaHitBox:GetTouchingParts() : {}```
+'''lua
+HitBox:GetTouchingParts() : {}
+```
 
 Returns a table of every part thats touching.
 _________________________________________________________________________________________________________________________________________________________
