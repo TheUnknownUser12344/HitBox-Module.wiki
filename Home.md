@@ -74,3 +74,4 @@ while task.wait() do
 end
 ```
 ![Third Showcase](https://github.com/TheUnknownUser12344/HitBox-Module/assets/128866149/72232023-2518-4bb3-a08c-39428b291535)
+Optionally, you can experiment with the AddDelay method
