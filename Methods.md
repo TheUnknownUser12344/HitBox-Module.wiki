@@ -59,3 +59,10 @@ HitBox:OnHit() : void
 ```
 
 Fires the onHit event running the function its connected to.
+_________________________________________________________________________________________________________________________________________________________
+
+```lua
+HitBox:GetAllHumanoids() : {}
+```
+
+Returns all the humanoids the part is currently in contact with.
