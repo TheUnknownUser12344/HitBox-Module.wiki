@@ -49,8 +49,8 @@ ________________________________________________________________________________
 
 Here is the full code:
 ```lua
-HitBox.OnHitEvent.Event:Connect(function(AllParts, AllHumanoids)
-	for index, humanoid in AllHumanoids do
+HitBox.OnHitEvent.Event:Connect(function(AllParts, Humanoids)
+	for index, humanoid in Humanoids do
 		HitBox:AddToFilter(humanoid)
 		humanoid:TakeDamage(20)
 	end
