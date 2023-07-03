@@ -44,6 +44,8 @@ ________________________________________________________________________________
 
 ```lua
 table.clear(HitBox:GetFilterTable())
+--OR
+HitBox._FilterTable = {}
 ```
 _________________________________________________________________________________________________________________________________________________________
 
@@ -64,4 +66,6 @@ repeat
 	task.wait()
 until tick() - Tick >= 2
 
-table.clear(HitBox:GetFilterTable())
+table.clear(HitBox:GetFilterTable()) 
+--OR
+HitBox._FilterTable = {}
