@@ -3,7 +3,7 @@ This page will show more advance examples of how to use the modules but will be 
 Assuming you already have required the and created a new hitbox we can start with by using the OnHitEvent to run a function whenevers its hit.
 
 ```lua
-HitBox:OnHitEvent.Event:Connect(function(AllParts, AllHumanoids)
+HitBox.OnHitEvent.Event:Connect(function(AllParts, AllHumanoids)
 
 end)
 ```
@@ -12,7 +12,7 @@ ________________________________________________________________________________
 In this example we will be doing damage to the humanoids so in the listener function you can add the humanoids to the filterTable and do damage to them.
 
 ```lua
-HitBox:OnHitEvent.Event:Connect(function(AllParts, Humanoids)
+HitBox.OnHitEvent.Event:Connect(function(AllParts, Humanoids)
     for _, humanoid in Humanoids do
         HitBox:AddToFilter(humanoid)
         humanoid:TakeDamage(15)
